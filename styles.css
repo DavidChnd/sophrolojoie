@@ -30,7 +30,7 @@
   --header-h: 76px;
 }
 
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 24px); }
 
 body {
   font-family: var(--font-body);
@@ -420,7 +420,9 @@ strong { font-weight: 700; color: var(--text); }
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 
 /* ===== PAGE CONFIDENTIALITÉ ===== */
-.legal-prose h2 { font-size: 1.35rem; margin: 40px 0 14px; }
+.legal-prose h2 { font-size: 1.5rem; margin: 48px 0 8px; }
+.legal-prose h2:first-child { margin-top: 0; }
+.legal-prose h3 { margin: 28px 0 8px; }
 .legal-prose ul { margin: 0 0 20px 22px; }
 .legal-prose li { margin-bottom: 6px; }
 .legal-prose a { color: var(--pink); text-decoration: underline; }
