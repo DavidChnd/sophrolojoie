@@ -111,7 +111,7 @@ strong { font-weight: 700; color: var(--text); }
 .btn-nav {
   background: var(--vert-clair);
   color: var(--text-dark) !important;
-  padding: 10px 24px;
+  padding: 11px 26px;
   border-radius: 50px;
 }
 .btn-nav:hover { filter: brightness(0.96); }
@@ -162,7 +162,7 @@ strong { font-weight: 700; color: var(--text); }
   list-style: none;
 }
 .nav-links a {
-  font-size: 0.9rem;
+  font-size: 1.08rem;
   font-weight: 600;
   color: var(--text-dark);
 }
@@ -273,7 +273,7 @@ strong { font-weight: 700; color: var(--text); }
   overflow: hidden;
   box-shadow: var(--shadow-lg);
 }
-.img-frame img { border-radius: var(--radius-lg); aspect-ratio: 3/4; object-fit: cover; width: 100%; }
+.img-frame img { border-radius: var(--radius-lg); width: 100%; height: auto; }
 
 .about-quick-text h2 { margin-bottom: 8px; }
 .about-cert {
@@ -305,6 +305,7 @@ strong { font-weight: 700; color: var(--text); }
 .benefit-icon img { width: 64px; height: 64px; object-fit: contain; margin: 0 auto; }
 .benefit-card p { font-size: 1rem; font-weight: 600; color: var(--text); line-height: 1.5; }
 
+.benefits.section { padding: 64px 0; }
 .benefits-cta { text-align: center; }
 .benefits-cta p {
   font-family: var(--font-display);
@@ -477,7 +478,7 @@ strong { font-weight: 700; color: var(--text); }
   letter-spacing: 0.08em;
   margin-bottom: 12px;
 }
-.page-hero p { font-size: 1.05rem; max-width: 600px; margin: 0 auto; }
+.page-hero p { font-size: clamp(1.2rem, 2.2vw, 1.45rem); max-width: 680px; margin: 0 auto; line-height: 1.5; }
 
 /* ===== PHOTOS ===== */
 .photo-frame {
@@ -720,4 +721,76 @@ strong { font-weight: 700; color: var(--text); }
   .infos-grid { grid-template-columns: 1fr; }
   .hero-cta { flex-direction: column; }
   .hero-cta .btn { text-align: center; }
+}
+
+/* ===== BESOINS SOUS LE SOUS-TITRE (accueil) ===== */
+.besoins {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: -12px 0 32px;
+}
+.besoins li {
+  position: relative;
+  padding: 9px 18px 9px 34px;
+  border-radius: 50px;
+  background: var(--vert-clair);
+  color: var(--text-dark);
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+.besoins li:nth-child(even) { background: var(--azur-clair); }
+/* petit pétale rose devant chaque besoin */
+.besoins li::before {
+  content: "";
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  width: 11px;
+  height: 11px;
+  margin-top: -5.5px;
+  background: var(--pink);
+  border-radius: 0 100% 0 100%;
+}
+
+/* ===== AJUSTEMENTS DEMANDÉS PAR CATHY ===== */
+.section-label.label-lg { font-size: 1.05rem; letter-spacing: 0.16em; }
+
+.important-note {
+  font-size: 1.15rem;
+  font-weight: 700;
+  font-style: normal;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  color: var(--text-dark);
+  margin: 32px 0;
+}
+
+.content-prose h2.h-enfants { font-size: 1.15rem; color: var(--text); }
+
+.deonto-logo { width: 150px; height: auto; margin: 0 auto 20px; }
+
+.nowrap { white-space: nowrap; }
+
+/* Textes justifiés (sauf cadres de l'accueil, cadres des traditions et textes centrés) */
+.content-prose p,
+.audience-card p,
+.deroulement-item p,
+.deonto-article p,
+.about-quick-text p,
+.contact-quick-text p,
+.contact-info-block p,
+.contact-page-form > p {
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
+.audience-card p + p { margin-top: 12px; }
+.photo-single { aspect-ratio: 4 / 3; max-width: 760px; margin: 0 auto 40px; }
+@media (max-width: 600px) {
+  .besoins { gap: 8px; }
+  .besoins li { font-size: 0.88rem; padding: 7px 14px 7px 30px; }
+  .besoins li::before { left: 12px; }
 }
