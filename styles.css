@@ -1,3 +1,10 @@
+/* ===== POLICE DU TITRE : Carolus FG (gratuite, usage commercial autorisé, voir fonts/Carolus.txt) ===== */
+@font-face {
+  font-family: 'Carolus FG';
+  src: url('fonts/carolus.ttf') format('truetype');
+  font-display: swap;
+}
+
 /* ===== RESET & BASE ===== */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -16,7 +23,7 @@
   --green-dark:   #3a5c4e;   /* pied de page */
 
   /* Polices : équivalents gratuits de Harrington et Sergio Trendy */
-  --font-logo:    'Federant', 'Georgia', serif;
+  --font-logo:    'Carolus FG', 'Georgia', serif;
   --font-display: 'Fraunces', 'Georgia', serif;
   --font-body:    'Fraunces', 'Georgia', serif;
 
@@ -149,9 +156,9 @@ strong { font-weight: 700; color: var(--text); }
 
 .logo {
   font-family: var(--font-logo);
-  font-size: 1.7rem;
+  font-size: 2rem;
   font-weight: 400;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.01em;
   color: var(--pink);
 }
 
@@ -202,8 +209,8 @@ strong { font-weight: 700; color: var(--text); }
 .hero-title {
   font-family: var(--font-logo);
   font-weight: 400;
-  font-size: clamp(3rem, 8vw, 5.4rem);
-  letter-spacing: 0.06em;
+  font-size: clamp(3.2rem, 8vw, 5.8rem);
+  letter-spacing: 0.01em;
   color: var(--pink);
   line-height: 1.1;
   margin-bottom: 20px;
