@@ -1,12 +1,7 @@
-// =========================================================
-//  CONFIGURATION DU FORMULAIRE DE CONTACT
-//  Indiquer ici l'adresse e-mail qui doit recevoir les messages.
-//  Au tout premier message envoyé, le service FormSubmit envoie
-//  un e-mail de confirmation à cette adresse : il faut cliquer
-//  sur le lien une seule fois pour activer le formulaire.
-// =========================================================
-const CONTACT_EMAIL = 'catherinedealmeida47@gmail.com';
-const PHONE_DISPLAY = '06 16 17 28 69';
+// Formulaire de contact : envoi classique via FormSubmit (https://formsubmit.co).
+// L'adresse de réception est dans l'attribut action des formulaires (index.html et contact.html).
+// Au tout premier envoi, FormSubmit envoie un e-mail d'activation à cette adresse :
+// il faut cliquer une seule fois sur le lien pour activer le formulaire.
 
 // Bandeau du haut : ombre au défilement
 const header = document.getElementById('header');
@@ -46,49 +41,14 @@ if ('IntersectionObserver' in window) {
   reveals.forEach(el => el.classList.add('visible'));
 }
 
-// Formulaire de contact
+// Formulaire de contact : retour sur la même page après l'envoi, avec un message de confirmation
 const form = document.getElementById('contactForm');
 const status = document.getElementById('formSuccess');
-
-function showStatus(text, ok) {
-  if (!status) return;
-  status.textContent = text;
-  status.classList.toggle('is-error', !ok);
-  status.style.display = 'block';
+const next = document.getElementById('formNext');
+if (form && next) {
+  next.value = location.origin + location.pathname + '?message=envoye#contactForm';
 }
-
-if (form) {
-  form.addEventListener('submit', async e => {
-    e.preventDefault();
-    const button = form.querySelector('button[type="submit"]');
-
-    if (!CONTACT_EMAIL) {
-      showStatus(`Le formulaire sera bientôt actif. En attendant, appelez-moi au ${PHONE_DISPLAY}.`, false);
-      return;
-    }
-
-    const data = Object.fromEntries(new FormData(form).entries());
-    if (data._honey) return; // robot détecté
-    delete data._honey;
-    data._subject = 'Nouveau message depuis le site Sophrolo\'Joie';
-    data._template = 'table';
-
-    const label = button ? button.textContent : '';
-    if (button) { button.disabled = true; button.textContent = 'Envoi en cours…'; }
-
-    try {
-      const res = await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(CONTACT_EMAIL)}`, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-        body: JSON.stringify(data)
-      });
-      if (!res.ok) throw new Error('HTTP ' + res.status);
-      form.reset();
-      showStatus('Merci, votre message a bien été envoyé ! Je vous réponds dans les meilleurs délais.', true);
-    } catch (err) {
-      showStatus(`Le message n'a pas pu être envoyé. Merci de réessayer ou de m'appeler au ${PHONE_DISPLAY}.`, false);
-    } finally {
-      if (button) { button.disabled = false; button.textContent = label; }
-    }
-  });
+if (status && new URLSearchParams(location.search).get('message') === 'envoye') {
+  status.textContent = 'Merci, votre message a bien été envoyé ! Je vous réponds dans les meilleurs délais.';
+  status.style.display = 'block';
 }

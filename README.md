@@ -20,11 +20,10 @@ sophrolojoie/
 
 Le formulaire passe par le service gratuit FormSubmit (https://formsubmit.co).
 
-1. L'adresse de Cathy est renseignée dans `script.js` : `catherinedealmeida47@gmail.com`.
+1. L'adresse de Cathy est dans l'attribut `action` des formulaires (`index.html` et `contact.html`) : `catherinedealmeida47@gmail.com`.
 2. Envoyer un premier message test depuis le site.
 3. Cathy reçoit un e-mail de FormSubmit : cliquer une fois sur le lien de confirmation.
 
-Tant que l'adresse est vide, le formulaire affiche un message invitant à appeler le 06 16 17 28 69.
 
 ## Reste à compléter
 

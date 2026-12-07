@@ -108,7 +108,11 @@
         <h2 style="margin-bottom:8px;">Envoyez-moi un message</h2>
         <p style="color:var(--text); margin-bottom:32px; font-size:0.9rem;">Pour une demande de rendez-vous, une question sur les séances ou les tarifs, n'hésitez pas à me contacter.</p>
 
-        <form class="contact-form" id="contactForm">
+        <form class="contact-form" id="contactForm" action="https://formsubmit.co/catherinedealmeida47@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="Nouveau message depuis le site Sophrolo'Joie" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="hidden" name="_next" value="https://davidchnd.github.io/sophrolojoie/contact.html?message=envoye#contactForm" id="formNext" />
           <div class="form-row">
             <input type="text" name="nom" placeholder="Nom *" required />
             <input type="text" name="prenom" placeholder="Prénom *" required />
