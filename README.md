@@ -20,7 +20,7 @@ sophrolojoie/
 
 Le formulaire passe par le service gratuit FormSubmit (https://formsubmit.co).
 
-1. Ouvrir `script.js` et renseigner l'adresse de Cathy : `const CONTACT_EMAIL = 'adresse@exemple.fr';`
+1. L'adresse de Cathy est renseignée dans `script.js` : `catherinedealmeida47@gmail.com`.
 2. Envoyer un premier message test depuis le site.
 3. Cathy reçoit un e-mail de FormSubmit : cliquer une fois sur le lien de confirmation.
 

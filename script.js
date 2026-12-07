@@ -5,7 +5,7 @@
 //  un e-mail de confirmation à cette adresse : il faut cliquer
 //  sur le lien une seule fois pour activer le formulaire.
 // =========================================================
-const CONTACT_EMAIL = '';
+const CONTACT_EMAIL = 'catherinedealmeida47@gmail.com';
 const PHONE_DISPLAY = '06 16 17 28 69';
 
 // Bandeau du haut : ombre au défilement
