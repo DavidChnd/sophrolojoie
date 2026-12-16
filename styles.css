@@ -750,17 +750,60 @@ strong { font-weight: 700; color: var(--text); }
   font-weight: 600;
   line-height: 1.35;
 }
-/* petit pétale rose devant chaque besoin */
+/* petit motif devant chaque besoin : mandala (couleurs du flyer) ou petit lotus */
+.besoins li { padding-left: 52px; min-height: 48px; }
 .besoins li::before {
   content: "";
   position: absolute;
-  left: 14px;
+  left: 11px;
   top: 50%;
-  width: 11px;
-  height: 11px;
-  margin-top: -5.5px;
-  background: var(--pink);
-  border-radius: 0 100% 0 100%;
+  width: 30px;
+  height: 30px;
+  margin-top: -15px;
+}
+.besoins.style-mandalas li::before {
+  background: var(--mandala, #7fbf7a);
+  -webkit-mask: url("images/mandala.svg") center / contain no-repeat;
+          mask: url("images/mandala.svg") center / contain no-repeat;
+}
+.besoins.style-mandalas li:nth-child(1) { --mandala: #7cbf78; } /* anxiété : vert */
+.besoins.style-mandalas li:nth-child(2) { --mandala: #5fc2a0; } /* sommeil : vert d'eau */
+.besoins.style-mandalas li:nth-child(3) { --mandala: #b58be0; } /* estime : lilas */
+.besoins.style-mandalas li:nth-child(4) { --mandala: #5cbfd6; } /* émotions : turquoise */
+.besoins.style-mandalas li:nth-child(5) { --mandala: #6fa9dc; } /* concentration : bleu */
+.besoins.style-mandalas li:nth-child(6) { --mandala: #9db36a; } /* événement : vert olive */
+.besoins.style-mandalas li:nth-child(7) { --mandala: #a7a7a7; } /* addictions : gris */
+.besoins.style-mandalas li:nth-child(8) { --mandala: #d8bf2e; } /* enfants : jaune */
+.besoins.style-lotus li::before {
+  background: url("images/lotus-icone.svg") center / contain no-repeat;
+}
+
+/* Boutons d'essai pour comparer les deux styles (temporaire) */
+.essai-style {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: -16px 0 22px;
+  font-size: 0.85rem;
+  color: var(--text);
+}
+.essai-style button {
+  font: inherit;
+  font-weight: 600;
+  padding: 5px 14px;
+  border: 1.5px solid var(--bg-alt);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text-dark);
+  cursor: pointer;
+  transition: background var(--transition), border-color var(--transition);
+}
+.essai-style + .besoins { margin-top: 0; }
+.essai-style button[aria-pressed="true"] {
+  background: var(--white);
+  border-color: var(--pink);
+  color: var(--pink);
 }
 
 /* ===== AJUSTEMENTS DEMANDÉS PAR CATHY ===== */
@@ -799,6 +842,6 @@ strong { font-weight: 700; color: var(--text); }
 .photo-single { aspect-ratio: 4 / 3; max-width: 760px; margin: 0 auto 40px; }
 @media (max-width: 480px) {
   .besoins { grid-template-columns: 1fr; gap: 8px; }
-  .besoins li { font-size: 0.9rem; padding: 9px 14px 9px 32px; }
-  .besoins li::before { left: 12px; }
+  .besoins li { font-size: 0.9rem; padding: 9px 14px 9px 48px; min-height: 44px; }
+  .besoins li::before { left: 10px; width: 28px; height: 28px; margin-top: -14px; }
 }

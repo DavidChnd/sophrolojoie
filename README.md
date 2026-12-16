@@ -27,7 +27,7 @@ Le formulaire passe par le service gratuit FormSubmit (https://formsubmit.co).
 
 ## Reste à compléter
 
-- Lien exact de la page Facebook (`index.html` et `contact.html`, actuellement une recherche Facebook).
+- Choix entre mandalas et petits lotus devant les besoins (accueil) : retirer ensuite le bloc « Essai de style » (`index.html`, `styles.css`, `script.js`).
 
 ## Hébergement sur GitHub Pages
 
