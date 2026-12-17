@@ -4,6 +4,11 @@
   src: url('fonts/carolus.ttf') format('truetype');
   font-display: swap;
 }
+@font-face {
+  font-family: 'CAT Childs';
+  src: url('fonts/cat-childs.ttf') format('truetype');
+  font-display: swap;
+}
 
 /* ===== RESET & BASE ===== */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -215,6 +220,11 @@ strong { font-weight: 700; color: var(--text); }
   line-height: 1.1;
   margin-bottom: 20px;
 }
+
+/* Essai temporaire : titre en CAT Childs, sous le titre actuel */
+.essai-police { margin: -6px 0 22px; }
+.essai-police-label { display: block; font-size: 0.85rem; color: var(--text); margin-bottom: 2px; }
+.essai-police-titre { display: block; font-family: 'CAT Childs', 'Georgia', serif; margin-bottom: 0; }
 
 .hero-sub {
   font-family: var(--font-display);

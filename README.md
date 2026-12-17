@@ -27,6 +27,7 @@ Le formulaire passe par le service gratuit FormSubmit (https://formsubmit.co).
 
 ## Reste à compléter
 
+- Choix de la police du titre : retirer ensuite le bloc « Essai de police » (`index.html`, `styles.css`) et, si CAT Childs est retenue, la mettre dans `--font-logo`.
 - Choix entre mandalas et petits lotus devant les besoins (accueil) : retirer ensuite le bloc « Essai de style » (`index.html`, `styles.css`, `script.js`).
 
 ## Hébergement sur GitHub Pages
