@@ -371,7 +371,7 @@ strong { font-weight: 700; color: var(--text); }
 .fb-link { display: inline-block; line-height: 0; transition: transform var(--transition); }
 .fb-link:hover { transform: scale(1.08); }
 .fb-logo { width: 20px; height: 20px; }
-.contact-info-block .fb-link { display: block; width: fit-content; margin-top: 4px; }
+.section-label .fb-link { vertical-align: middle; margin-left: 8px; }
 .fb-icon { width: 20px; height: 20px; display: inline-block; vertical-align: -3px; margin-right: 4px; }
 .info-link { color: var(--pink); font-weight: 700; }
 .info-link:hover { text-decoration: underline; }
