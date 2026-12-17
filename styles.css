@@ -367,6 +367,11 @@ strong { font-weight: 700; color: var(--text); }
 .info-icon { font-size: 2rem; margin-bottom: 12px; display: flex; justify-content: center; }
 .info-icon svg { width: 36px; height: 36px; }
 .info-card h3 { font-size: 1.05rem; color: var(--text-dark); margin-bottom: 8px; }
+/* Logo Facebook cliquable (accueil et page Contact) */
+.fb-link { display: inline-block; line-height: 0; transition: transform var(--transition); }
+.fb-link:hover { transform: scale(1.08); }
+.fb-logo { width: 34px; height: 34px; }
+.contact-info-block .fb-link { display: block; width: fit-content; margin-top: 4px; }
 .fb-icon { width: 20px; height: 20px; display: inline-block; vertical-align: -3px; margin-right: 4px; }
 .info-link { color: var(--pink); font-weight: 700; }
 .info-link:hover { text-decoration: underline; }
