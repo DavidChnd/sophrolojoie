@@ -684,11 +684,8 @@ strong { font-weight: 700; color: var(--text); }
   .seance-grid .photo-frame { position: static; }
 }
 
-@media (max-width: 768px) {
-  :root { --header-h: 64px; }
-  .section { padding: 64px 0; }
-  .container { padding: 0 24px; }
-
+/* Menu repliable (bouton à trois traits) jusqu'à la taille tablette */
+@media (max-width: 1024px) {
   .nav-toggle { display: flex; }
   .nav-links {
     position: fixed;
@@ -706,6 +703,13 @@ strong { font-weight: 700; color: var(--text); }
   }
   .nav-links.open { right: 0; }
   .nav-links a { font-size: 1.1rem; }
+}
+
+@media (max-width: 768px) {
+  :root { --header-h: 64px; }
+  .section { padding: 64px 0; }
+  .container { padding: 0 24px; }
+
 
   .hero { padding-top: calc(var(--header-h) + 40px); }
   .infos-grid { grid-template-columns: 1fr 1fr; }
