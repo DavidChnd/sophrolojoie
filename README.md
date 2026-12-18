@@ -28,9 +28,10 @@ Le formulaire passe par le service gratuit FormSubmit (https://formsubmit.co).
 ## Hébergement sur GitHub Pages
 
 1. **Settings → Pages**, branche `main` comme source.
-2. Le site est accessible à : `https://davidchnd.github.io/sophrolojoie/`
+2. Le site est accessible à : `https://cathy-sophrologue47.fr/` (l'ancienne adresse davidchnd.github.io/sophrolojoie redirige vers le nouveau domaine)
 
-## Nom de domaine sophrolojoie.fr (optionnel)
+## Nom de domaine : cathy-sophrologue47.fr
 
-- Créer un fichier `CNAME` contenant uniquement : `sophrolojoie.fr`
-- Chez le registrar, enregistrements A vers 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
+- Acheté chez OVH (au nom de David), relié au site par le fichier `CNAME` à la racine du dépôt.
+- Zone DNS chez OVH : 4 enregistrements A sur le domaine principal vers 185.199.108.153, 185.199.109.153, 185.199.110.153 et 185.199.111.153, et un CNAME `www` vers `davidchnd.github.io.`. Les MX et SPF d'OVH sont conservés pour la messagerie.
+- Dans Settings → Pages, cocher « Enforce HTTPS » une fois le certificat émis par GitHub.
