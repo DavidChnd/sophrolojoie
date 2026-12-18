@@ -1,9 +1,4 @@
-/* ===== POLICE DU TITRE : Carolus FG (gratuite, usage commercial autorisé, voir fonts/Carolus.txt) ===== */
-@font-face {
-  font-family: 'Carolus FG';
-  src: url('fonts/carolus.ttf') format('truetype');
-  font-display: swap;
-}
+/* ===== POLICE DU TITRE : CAT Childs (gratuite, usage commercial autorisé, voir fonts/CATChilds.txt) ===== */
 @font-face {
   font-family: 'CAT Childs';
   src: url('fonts/cat-childs.ttf') format('truetype');
@@ -28,7 +23,7 @@
   --green-dark:   #3a5c4e;   /* pied de page */
 
   /* Polices : équivalents gratuits de Harrington et Sergio Trendy */
-  --font-logo:    'Carolus FG', 'Georgia', serif;
+  --font-logo:    'CAT Childs', 'Georgia', serif;
   --font-display: 'Fraunces', 'Georgia', serif;
   --font-body:    'Fraunces', 'Georgia', serif;
 
@@ -221,11 +216,6 @@ strong { font-weight: 700; color: var(--text); }
   margin-bottom: 20px;
 }
 
-/* Essai temporaire : titre en CAT Childs, sous le titre actuel */
-.essai-police { margin: -6px 0 22px; }
-.essai-police-label { display: block; font-size: 0.85rem; color: var(--text); margin-bottom: 2px; }
-.essai-police-titre { display: block; font-family: 'CAT Childs', 'Georgia', serif; margin-bottom: 0; }
-
 .hero-sub {
   font-family: var(--font-display);
   font-weight: 700;
@@ -322,18 +312,10 @@ strong { font-weight: 700; color: var(--text); }
 .benefit-icon img { width: 64px; height: 64px; object-fit: contain; margin: 0 auto; }
 .benefit-card p { font-size: 1rem; font-weight: 600; color: var(--text); line-height: 1.5; }
 
-.benefits.section { padding: 64px 0; }
-.benefits-cta { text-align: center; }
-.benefits-cta p {
-  font-family: var(--font-display);
-  font-size: 1.3rem;
-  font-weight: 700;
-  color: var(--text-dark);
-  margin-bottom: 20px;
-}
 
 /* ===== TARIFS (accueil) ===== */
 .tarifs-quick-inner { text-align: center; }
+.tarifs-quick.section { padding-top: 24px; }  /* suit directement la présentation, même fond */
 .tarifs-cards {
   display: flex;
   justify-content: center;
@@ -358,6 +340,7 @@ strong { font-weight: 700; color: var(--text); }
 .tarif-price span { font-size: 1.5rem; }
 .tarif-desc { font-size: 0.9rem; margin-top: 6px; }
 .tarifs-note { margin: 8px 0 28px; }
+.tarifs-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 16px; }
 
 /* ===== INFOS PRATIQUES ===== */
 .infos-grid {
@@ -385,6 +368,9 @@ strong { font-weight: 700; color: var(--text); }
 .fb-icon { width: 20px; height: 20px; display: inline-block; vertical-align: -3px; margin-right: 4px; }
 .info-link { color: var(--pink); font-weight: 700; }
 .info-link:hover { text-decoration: underline; }
+/* Accueil : logo Facebook + nom de la page dans le cadre Facebook */
+.fb-page { display: inline-flex; align-items: center; gap: 10px; text-align: left; line-height: 1.35; }
+.fb-page .fb-logo { width: 28px; height: 28px; flex-shrink: 0; }
 .info-card p { font-size: 0.95rem; }
 
 /* ===== CONTACT RAPIDE ===== */
@@ -765,7 +751,7 @@ strong { font-weight: 700; color: var(--text); }
   font-weight: 600;
   line-height: 1.35;
 }
-/* petit motif devant chaque besoin : mandala (couleurs du flyer) ou petit lotus */
+/* petit mandala devant chaque besoin (couleurs du flyer) */
 .besoins li { padding-left: 52px; min-height: 48px; }
 .besoins li::before {
   content: "";
@@ -775,51 +761,18 @@ strong { font-weight: 700; color: var(--text); }
   width: 30px;
   height: 30px;
   margin-top: -15px;
-}
-.besoins.style-mandalas li::before {
   background: var(--mandala, #7fbf7a);
   -webkit-mask: url("images/mandala.svg") center / contain no-repeat;
           mask: url("images/mandala.svg") center / contain no-repeat;
 }
-.besoins.style-mandalas li:nth-child(1) { --mandala: #7cbf78; } /* anxiété : vert */
-.besoins.style-mandalas li:nth-child(2) { --mandala: #5fc2a0; } /* sommeil : vert d'eau */
-.besoins.style-mandalas li:nth-child(3) { --mandala: #b58be0; } /* estime : lilas */
-.besoins.style-mandalas li:nth-child(4) { --mandala: #5cbfd6; } /* émotions : turquoise */
-.besoins.style-mandalas li:nth-child(5) { --mandala: #6fa9dc; } /* concentration : bleu */
-.besoins.style-mandalas li:nth-child(6) { --mandala: #9db36a; } /* événement : vert olive */
-.besoins.style-mandalas li:nth-child(7) { --mandala: #a7a7a7; } /* addictions : gris */
-.besoins.style-mandalas li:nth-child(8) { --mandala: #d8bf2e; } /* enfants : jaune */
-.besoins.style-lotus li::before {
-  background: url("images/lotus-icone.svg") center / contain no-repeat;
-}
-
-/* Boutons d'essai pour comparer les deux styles (temporaire) */
-.essai-style {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px;
-  margin: -16px 0 22px;
-  font-size: 0.85rem;
-  color: var(--text);
-}
-.essai-style button {
-  font: inherit;
-  font-weight: 600;
-  padding: 5px 14px;
-  border: 1.5px solid var(--bg-alt);
-  border-radius: 999px;
-  background: transparent;
-  color: var(--text-dark);
-  cursor: pointer;
-  transition: background var(--transition), border-color var(--transition);
-}
-.essai-style + .besoins { margin-top: 0; }
-.essai-style button[aria-pressed="true"] {
-  background: var(--white);
-  border-color: var(--pink);
-  color: var(--pink);
-}
+.besoins li:nth-child(1) { --mandala: #7cbf78; } /* anxiété : vert */
+.besoins li:nth-child(2) { --mandala: #5fc2a0; } /* sommeil : vert d'eau */
+.besoins li:nth-child(3) { --mandala: #b58be0; } /* estime : lilas */
+.besoins li:nth-child(4) { --mandala: #5cbfd6; } /* émotions : turquoise */
+.besoins li:nth-child(5) { --mandala: #6fa9dc; } /* concentration : bleu */
+.besoins li:nth-child(6) { --mandala: #9db36a; } /* événement : vert olive */
+.besoins li:nth-child(7) { --mandala: #a7a7a7; } /* addictions : gris */
+.besoins li:nth-child(8) { --mandala: #d8bf2e; } /* enfants : jaune */
 
 /* ===== AJUSTEMENTS DEMANDÉS PAR CATHY ===== */
 .section-label.label-lg { font-size: 1.05rem; letter-spacing: 0.16em; }
@@ -836,6 +789,16 @@ strong { font-weight: 700; color: var(--text); }
 
 .content-prose h2.h-enfants { font-size: 1.15rem; color: var(--text); }
 
+/* Pages La sophrologie et Contact : contenu remonté sous le titre de la page */
+.section.after-hero { padding-top: 8px; }
+
+/* Page Votre sophrologue : début de l'histoire à côté de la photo, suite en dessous */
+.sophrologue-grid { align-items: center; }
+.sophrologue-grid .content-prose h2 { margin-top: 4px; }
+.sophrologue-suite { margin-top: 48px; }
+.sophrologue-suite p { margin-bottom: 20px; line-height: 1.9; }
+.sophrologue-suite .h-specialisation { color: var(--green-dark); margin-bottom: 12px; font-size: 1.1rem; }
+
 .deonto-logo { width: 150px; height: auto; margin: 0 auto 20px; }
 
 .nowrap { white-space: nowrap; }
@@ -848,10 +811,11 @@ strong { font-weight: 700; color: var(--text); }
 .about-quick-text p,
 .contact-quick-text p,
 .contact-info-block p,
-.contact-page-form > p {
+.contact-page-form > p,
+.sophrologue-suite p {
   text-align: justify;
-  hyphens: auto;
-  -webkit-hyphens: auto;
+  hyphens: manual;          /* pas de mots coupés par un trait d'union en fin de ligne */
+  -webkit-hyphens: manual;
 }
 .audience-card p + p { margin-top: 12px; }
 .photo-single { aspect-ratio: 4 / 3; max-width: 760px; margin: 0 auto 40px; }

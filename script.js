@@ -41,22 +41,6 @@ if ('IntersectionObserver' in window) {
   reveals.forEach(el => el.classList.add('visible'));
 }
 
-// Essai temporaire : comparer mandalas et petits lotus devant les besoins (accueil)
-// Lien direct possible : ?style=mandalas ou ?style=lotus
-const besoins = document.getElementById('besoins');
-const essaiBtns = document.querySelectorAll('.essai-style button');
-function choisirStyle(style) {
-  if (!besoins) return;
-  besoins.classList.remove('style-mandalas', 'style-lotus');
-  besoins.classList.add('style-' + style);
-  essaiBtns.forEach(b => b.setAttribute('aria-pressed', b.dataset.style === style ? 'true' : 'false'));
-}
-if (besoins) {
-  const demande = new URLSearchParams(location.search).get('style');
-  if (demande === 'lotus' || demande === 'mandalas') choisirStyle(demande);
-  essaiBtns.forEach(b => b.addEventListener('click', () => choisirStyle(b.dataset.style)));
-}
-
 // Formulaire de contact : retour sur la même page après l'envoi, avec un message de confirmation
 const form = document.getElementById('contactForm');
 const status = document.getElementById('formSuccess');
