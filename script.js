@@ -1,7 +1,6 @@
-// Formulaire de contact : envoi classique via FormSubmit (https://formsubmit.co).
-// L'adresse de réception est dans l'attribut action des formulaires (index.html et contact.html).
-// Au tout premier envoi, FormSubmit envoie un e-mail d'activation à cette adresse :
-// il faut cliquer une seule fois sur le lien pour activer le formulaire.
+// Formulaire de contact : envoi classique via Web3Forms (https://web3forms.com).
+// La clé d'accès (access_key) est dans les formulaires de index.html et contact.html.
+// Les messages arrivent dans la boîte mail reliée à cette clé.
 
 // Bandeau du haut : ombre au défilement
 const header = document.getElementById('header');

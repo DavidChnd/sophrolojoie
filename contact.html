@@ -107,11 +107,11 @@
         <h2 style="margin-bottom:8px;"><span class="nowrap">Envoyez-moi</span> un message</h2>
         <p style="color:var(--text); margin-bottom:32px; font-size:0.9rem;">Pour une demande de <span class="nowrap">rendez-vous</span>, une question sur les séances ou les tarifs, n'hésitez pas à me contacter.</p>
 
-        <form class="contact-form" id="contactForm" action="https://formsubmit.co/catherinedealmeida47@gmail.com" method="POST">
-          <input type="hidden" name="_subject" value="Nouveau message depuis le site Sophrolo'Joie" />
-          <input type="hidden" name="_template" value="table" />
-          <input type="hidden" name="_captcha" value="false" />
-          <input type="hidden" name="_next" value="https://cathy-sophrologue47.fr/contact.html?message=envoye#contactForm" id="formNext" />
+        <form class="contact-form" id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="052f60d6-3535-4404-ad34-008760570306" />
+          <input type="hidden" name="subject" value="Nouveau message depuis le site Sophrolo'Joie" />
+          <input type="hidden" name="from_name" value="Site Sophrolo'Joie" />
+          <input type="hidden" name="redirect" value="https://cathy-sophrologue47.fr/contact.html?message=envoye#contactForm" id="formNext" />
           <div class="form-row">
             <input type="text" name="nom" placeholder="Nom *" required />
             <input type="text" name="prenom" placeholder="Prénom *" required />
@@ -127,7 +127,6 @@
             <option>Autre</option>
           </select>
           <textarea name="message" placeholder="Votre message *" rows="5" required></textarea>
-          <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
           <p class="form-legal">En soumettant ce formulaire, vous acceptez que vos données soient utilisées pour vous recontacter dans le cadre de votre demande, conformément à notre <a href="politique-confidentialite.html">politique de confidentialité</a>.</p>
           <button type="submit" class="btn btn-bandeau">Envoyer mon message</button>
           <p class="form-success" id="formSuccess" role="status" aria-live="polite"></p>

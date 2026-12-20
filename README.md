@@ -18,12 +18,11 @@ sophrolojoie/
 
 ## Formulaire de contact
 
-Le formulaire passe par le service gratuit FormSubmit (https://formsubmit.co).
+Le formulaire passe par le service gratuit Web3Forms (https://web3forms.com, 250 messages par mois). FormSubmit a été abandonné en décembre 2026 (pannes à répétition).
 
-1. L'adresse de Cathy est dans l'attribut `action` des formulaires (`index.html` et `contact.html`) : `catherinedealmeida47@gmail.com`.
-2. Envoyer un premier message test depuis le site.
-3. Cathy reçoit un e-mail de FormSubmit : cliquer une fois sur le lien de confirmation.
-
+1. La clé d'accès Web3Forms est dans le champ caché `access_key` des formulaires (`index.html` et `contact.html`). Elle est publique par conception.
+2. Les messages arrivent dans la boîte mail reliée à cette clé (catherinedealmeida47@gmail.com).
+3. Après l'envoi, le champ `redirect` ramène le visiteur sur la même page avec un message de confirmation (même domaine obligatoire en offre gratuite).
 
 ## Hébergement sur GitHub Pages
 

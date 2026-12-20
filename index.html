@@ -210,18 +210,17 @@
         <p>Je vous réponds dans les meilleurs délais et suis disponible du lundi au vendredi de 10h à 20h.</p>
         <a href="tel:0616172869" class="btn btn-vert mobile-cta">Appeler maintenant</a>
       </div>
-      <form class="contact-form" id="contactForm" action="https://formsubmit.co/catherinedealmeida47@gmail.com" method="POST">
-          <input type="hidden" name="_subject" value="Nouveau message depuis le site Sophrolo'Joie" />
-          <input type="hidden" name="_template" value="table" />
-          <input type="hidden" name="_captcha" value="false" />
-          <input type="hidden" name="_next" value="https://cathy-sophrologue47.fr/?message=envoye#contactForm" id="formNext" />
+      <form class="contact-form" id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="052f60d6-3535-4404-ad34-008760570306" />
+          <input type="hidden" name="subject" value="Nouveau message depuis le site Sophrolo'Joie" />
+          <input type="hidden" name="from_name" value="Site Sophrolo'Joie" />
+          <input type="hidden" name="redirect" value="https://cathy-sophrologue47.fr/?message=envoye#contactForm" id="formNext" />
         <div class="form-row">
           <input type="text" name="nom" placeholder="Nom *" required />
           <input type="text" name="prenom" placeholder="Prénom *" required />
         </div>
         <input type="email" name="email" placeholder="Votre email *" required />
         <textarea name="message" placeholder="Votre message *" rows="4" required></textarea>
-        <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
         <button type="submit" class="btn btn-vert">Envoyer</button>
         <p class="form-success" id="formSuccess" role="status" aria-live="polite"></p>
       </form>
